@@ -1,6 +1,6 @@
 # Md Samad
 
-Chicago, IL | (614) 806-0483 | samadmd6020@gmail.com | [md-samad.com](https://md-samad.com) | [linkedin.com/in/md-samad-msu](https://www.linkedin.com/in/md-samad-msu/) | [github.com/samadmd786](https://github.com/samadmd786)
+Philadelphia, PA (open to relocation) | (614) 806-0483 | samadmd6020@gmail.com | [md-samad.com](https://md-samad.com) | [linkedin.com/in/md-samad-msu](https://www.linkedin.com/in/md-samad-msu/) | [github.com/samadmd786](https://github.com/samadmd786)
 
 ---
 
